@@ -7,3 +7,4 @@ print(f"Suger amount id after increment: {id(suger_amount)}")
 
 a=12
 print(f"value of a is {a}")
+print(type(5.4))
